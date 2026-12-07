@@ -435,7 +435,7 @@ export default function Home() {
                   ✦
                 </div>
                 <div>
-                  React · Next 14
+                  React · Next 16
                   <br />
                   <small>App router</small>
                 </div>
