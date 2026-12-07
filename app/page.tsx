@@ -193,6 +193,14 @@ export default function Home() {
       stack: ['PHP', 'React JS', 'PostgreSQL'],
     },
     {
+      cat: 'work',
+      period: '2025',
+      title: 'Formateur',
+      org: 'Coder Dojo Fianarantsoa',
+      desc: "Animation d'ateliers bénévoles d'initiation à la programmation pour les jeunes, dans le cadre du mouvement international CoderDojo.",
+      stack: [] as string[],
+    },
+    {
       cat: 'cert',
       period: '16 juin — 04 juillet 2025',
       title: 'Data Analyst avec Excel',
@@ -542,7 +550,7 @@ export default function Home() {
           <div className="stats">
             {[
               { count: 3, label: "Années d'études · ENI" },
-              { count: 1, label: 'Stage en entreprise' },
+              { count: 2, label: 'Stages en entreprise' },
               { count: 2, label: 'Certifications obtenues', sup: '' },
               { count: 12, label: 'Technos travaillées', sup: '+' },
             ].map((s, i) => (
@@ -856,32 +864,31 @@ export default function Home() {
               </div>
             </article>
 
-            {/* Cartyping */}
+            {/* TicketMaster Gen */}
             <article className="project feature reveal carousel-slide" data-delay="1">
               <div className="project-cover">
                 <span className="project-tag">Projet Perso</span>
                 <div className="project-actions">
-                  <a className="icon-btn" href="https://github.com/ElyseRaz/cartyping" target="_blank" rel="noopener noreferrer" title="GitHub"><GithubIcon /></a>
-                  <a className="icon-btn" href="https://cartyping.up.railway.app/" target="_blank" rel="noopener noreferrer" title="Live demo"><ExternalIcon /></a>
+                  <a className="icon-btn" href="https://ticket-master-gen.vercel.app" target="_blank" rel="noopener noreferrer" title="Live demo"><ExternalIcon /></a>
                 </div>
                 <div className="preview pv pv-api">
-                  <div className="pv-api-line"><span className="c">{'// Cartyping — speed test'}</span></div>
-                  <div className="pv-api-line"><span className="k">WPM</span>{' '}<span className="s">&quot;87&quot;</span>{' '}<span className="c">↑ record</span></div>
-                  <div className="pv-api-line"><span className="k">ACC</span>{' '}<span className="s">&quot;96.4%&quot;</span></div>
-                  <div className="pv-api-line"><span className="c">{'// timer: 60s mode'}</span></div>
-                  <div className="pv-api-line"><span className="k">SCORE</span>{' '}<span className="s">&quot;1240 pts&quot;</span></div>
-                  <div className="pv-api-line"><span className="c">{'// Railway · Node.js'}</span></div>
+                  <div className="pv-api-line"><span className="c">{'// TicketMaster Gen — billet #0042'}</span></div>
+                  <div className="pv-api-line"><span className="k">QR</span>{' '}<span className="s">&quot;signé&quot;</span>{' '}<span className="c">✓ valide hors-ligne</span></div>
+                  <div className="pv-api-line"><span className="k">LOT</span>{' '}<span className="s">&quot;100 000 billets max&quot;</span></div>
+                  <div className="pv-api-line"><span className="c">{'// numérotation sans doublon'}</span></div>
+                  <div className="pv-api-line"><span className="k">SCAN</span>{' '}<span className="s">&quot;1 entrée / billet&quot;</span></div>
+                  <div className="pv-api-line"><span className="c">{'// Vercel · PWA'}</span></div>
                 </div>
-                <ProjectImage src="/cartyping.png" alt="Cartyping" />
+                <ProjectImage src="/ticketmastergen.png" alt="TicketMaster Gen" />
               </div>
               <div className="project-body">
-                <div className="project-title">Cartyping</div>
+                <div className="project-title">TicketMaster Gen</div>
                 <p className="project-desc">
-                  Application de test de vitesse de frappe au clavier avec thème automobile.
-                  Statistiques en temps réel, classements et modes de jeu variés.
+                  Éditeur de billets avec QR codes signés, numérotation sans doublon et impression
+                  précise sur planche. Contrôle d&apos;entrée par scan, fonctionnel même hors ligne.
                 </p>
                 <div className="project-techs">
-                  {['Next JS', 'PostgreSQL','Railway','TypeScript'].map(t => <span key={t} className="tech-pill">{t}</span>)}
+                  {['React', 'TypeScript','Vite','Railway'].map(t => <span key={t} className="tech-pill">{t}</span>)}
                 </div>
               </div>
             </article>
